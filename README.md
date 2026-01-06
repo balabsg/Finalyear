@@ -1,2 +1,2 @@
 # Finalyear
-Panimalar Engineering College
+Department of IT, Panimalar Engineering College
